@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Built-in self-test (9 checks)
+        run: python3 nonce_audit.py --selftest
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Demo data must be CRITICAL (exit 2)
+        run: |
+          set +e
+          python3 nonce_audit.py --sigs demo_biased.json
+          test $? -eq 2
