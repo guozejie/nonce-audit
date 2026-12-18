@@ -1,0 +1,22 @@
+{
+ "sigs": [
+  {
+   "txid": "demo0",
+   "r": "0xeb6cb9aaf20d0c3902c74a7db5a00cfe4bd0669bb620e10f2bd4b43c02b4a6d0",
+   "s": "0x286cac7262783bcf2c928ea248e7738e2d55400cda0540b609e2fed954aa359d",
+   "z": "0xb2a76a8a0fd31d20665c7527df0af1b8c207bd80f73122c07fad0d6c52993fce"
+  },
+  {
+   "txid": "demo1",
+   "r": "0xeb6cb9aaf20d0c3902c74a7db5a00cfe4bd0669bb620e10f2bd4b43c02b4a6d0",
+   "s": "0x286cac7262783bcf2c928ea248e7738e2d55400cda0540b609e2fed954aa359d",
+   "z": "0xb2a76a8a0fd31d20665c7527df0af1b8c207bd80f73122c07fad0d6c52993fcf"
+  },
+  {
+   "txid": "demo2",
+   "r": "0xeb6cb9aaf20d0c3902c74a7db5a00cfe4bd0669bb620e10f2bd4b43c02b4a6d0",
+   "s": "0x286cac7262783bcf2c928ea248e7738e2d55400cda0540b609e2fed954aa359d",
+   "z": "0xb2a76a8a0fd31d20665c7527df0af1b8c207bd80f73122c07fad0d6c52993fcc"
+  }
+ ]
+}
